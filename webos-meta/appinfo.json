@@ -1,0 +1,18 @@
+{
+	"id": "com.webos.app.commercial.lgpresenter.screenviewer",
+	"version": "1.0.0",
+	"vendor": "LG Electronics",
+	"type": "web",
+	"main": "index.html",
+	"title": "LGPresenter screenViewer",
+	"icon": "icon.png",
+	"uiRevision": 2,
+	"noSplashOnLaunch": false,
+	"defaultWindowType": "card",
+	"visible": false,
+	"useVirtualKeyboard": false,
+	"crossDomainSecurity": "low",
+	"bgColor": "#5B6663",
+	"splashBackground": "./assets/splash.png",
+	"trustLevel": "trusted"
+}

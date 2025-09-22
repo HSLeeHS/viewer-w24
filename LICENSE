@@ -1,0 +1,293 @@
+### Open Source Software Notice ###
+
+This product from LG Electronics, Inc. contains the open source software detailed below. Please refer to the indicated open source licenses (as are included following this notice) for the terms and conditions of their use.
+
+_________________________________________________________________________________________________________________________
+
+Please be informed that LG Electronics, Inc. product may contain open source software listed in the tables below.
+
+adapter (BSD-3-Clause)
+https://www.npmjs.com/package/webrtc-adapter
+Copyright (c) 2014, The WebRTC project authors.
+
+after (MIT)
+https://github.com/Raynos/after
+Copyright (c) 2011 Raynos
+
+amitport-blob (MIT)
+https://github.com/amitport/blob
+Copyright (c) 2014 Rase
+
+arraybuffer.slice (MIT)
+https://github.com/rase-/arraybuffer.slice
+Copyright (C) 2013 Rase-
+
+async (MIT)
+https://www.npmjs.com/package/async
+
+async-limiter (MIT)
+https://github.com/STRML/async-limiter
+Copyright (c) 2017 Samuel Reed <samuel.trace.reed@gmail.com>
+
+attachmediastream (MIT)
+https://github.com/otalk/attachMediaStream
+Copyright (c) Henrik Joreteg <henrik@andyet.net>
+
+backo2 (MIT)
+https://www.npmjs.com/package/backo2
+Copyright (c) 2012 Niklas von Hertzen Licensed under the MIT license.
+
+base64-arraybuffer (MIT)
+https://github.com/niklasvh/base64-arraybuffer
+Copyright (c) 2012 Niklas von Hertzen
+
+better-assert (MIT)
+https://github.com/tj/better-assert
+Copyright (c) 2012 TJ Holowaychuk <tj@vision-media.ca>
+
+cipher-base (MIT)
+https://github.com/crypto-browserify/cipher-base
+Copyright (c) 2017 crypto-browserify contributors
+
+component-bind (MIT)
+https://github.com/component/bind
+Copyright (c) 2012 TJ Holowaychuk
+
+component-emitter (MIT)
+https://github.com/component/emitter
+Copyright (c) 2014 Component contributors <dev@component.io>
+
+createHash (MIT)
+https://github.com/crypto-browserify/createHash
+Copyright (c) 2017 crypto-browserify contributors
+
+createHmac (MIT)
+https://github.com/crypto-browserify/createHmac
+Copyright (c) 2017 crypto-browserify contributors
+
+DefinitelyTyped (MIT)
+https://github.com/DefinitelyTyped/DefinitelyTyped
+ Copyright (c) Microsoft Corporation.
+Copyright (c) Microsoft Corporation
+
+filetransfer (MIT)
+https://github.com/otalk/filetransfer
+
+getScreenMedia (MIT)
+https://github.com/otalk/getScreenMedia
+
+hark (MIT)
+https://github.com/latentflip/hark
+
+has-binary2 (MIT)
+https://www.npmjs.com/package/has-binary2
+
+has-cors (MIT)
+https://github.com/component/has-cors
+
+hash-base (MIT)
+https://github.com/crypto-browserify/hash-base
+Copyright (c) 2016 Kirill Fomichev
+
+iana-hashes (MIT)
+https://github.com/legastero/iana-hashes
+Copyright (c) Lance Stout <lancestout@gmail.com>
+
+inherit (MIT)
+https://github.com/component/inherit
+Copyright (c) 2013 TJ Holowaychuk
+
+inherits (ISC)
+https://github.com/isaacs/inherits
+Copyright (c) Isaac Z. Schlueter
+
+isarray (MIT)
+https://github.com/juliangruber/isarray
+Copyright (c) 2013 Julian Gruber <julian@juliangruber.com>
+
+localmedia (ISC)
+https://github.com/otalk/localmedia
+Copyright (c) 2013 Henrik Joreteg
+
+md5.js (MIT)
+https://github.com/crypto-browserify/md5.js
+Copyright (c) 2016 Kirill Fomichev
+
+mitt (MIT)
+https://www.npmjs.com/package/mitt
+Copyright (c) 2017 Jason Miller
+
+mjwwit-node-XMLHttpRequest (MIT)
+https://www.npmjs.com/package/xmlhttprequest-ssl
+Copyright (c) 2010 passive.ly LLC
+
+mockconsole (MIT)
+https://github.com/HenrikJoreteg/mockconsole
+
+ms.js (MIT)
+https://www.npmjs.com/package/ms
+Copyright (c) 2016 Zeit, Inc.
+
+npm:callsite (MIT)
+https://www.npmjs.com/package/callsite
+
+npm:indexof (MIT)
+https://www.npmjs.com/package/indexof
+
+object-assign (MIT)
+https://github.com/sindresorhus/object-assign
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+object-component (MIT)
+https://www.npmjs.com/package/object-component
+
+parseqs (MIT)
+https://github.com/get/querystring
+Copyright (c) 2015 Gal Koren
+
+parseuri (MIT)
+https://libraries.io/npm/parseuri/0.0.2
+Copyright (c) 2014 Gal Koren
+
+preact (MIT)
+https://www.npmjs.com/package/preact
+Copyright (c) 2017 Jason Miller
+
+preact-smitty (MIT)
+https://www.npmjs.com/package/preact-smitty
+Copyright (c) 2016 Kye Hohenberger
+
+query-string (MIT)
+https://github.com/sindresorhus/query-string
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+randombytes (MIT)
+https://github.com/crypto-browserify/randombytes
+Copyright (c) 2017 crypto-browserify
+
+readable-stream (MIT)
+https://github.com/nodejs/readable-stream
+Copyright (c) Joyent, Inc. and other Node contributors.
+
+ripemd160 (MIT)
+https://www.npmjs.org/ripemd160
+Copyright (c) 2016 crypto-browserify
+
+RTCPeerConnection (MIT)
+https://github.com/otalk/RTCPeerConnection
+
+safe-buffer (MIT)
+https://github.com/feross/safe-buffer
+Copyright (c) Feross Aboukhadijeh
+
+sdp (MIT)
+https://github.com/otalk/sdp
+Copyright (c) 2017 Philipp Hancke
+
+sdp-jingle-json (MIT)
+https://github.com/otalk/sdp-jingle-json
+Copyright (c) 2013 Lance Stout
+Copyright (c) 2012-2013 ESTOS GmbH
+
+sha.js (BSD-3-Clause, MIT)
+https://www.npmjs.org/sha.js
+
+SimpleWebRTC (MIT)
+https://simplewebrtc.com
+Copyright (c) 2013 by &yet, LLC.
+
+smitty (MIT)
+https://www.npmjs.com/package/smitty
+Copyright (c) 2016 Kye Hohenberger
+
+socket.io (MIT)
+https://github.com/Automattic/socket.io
+Copyright (c) 2014-2015 Automattic <dev@cloudup.com>
+Copyright (c) 2016 Guillermo Rauch (@rauchg)
+
+socket.io-client (MIT)
+http://socket.io
+
+socket.io-parser (MIT)
+https://github.com/socketio/socket.io-parser
+Copyright (c) 2014 Guillermo Rauch <guillermo@learnboost.com>
+
+strict-uri-encode (MIT)
+https://github.com/kevva/strict-uri-encode
+Copyright (c) Kevin Mårtensson <kevinmartensson@gmail.com> (github.com/kevva)
+
+string_decoder (MIT)
+https://github.com/rvagg/string_decoder
+Copyright (c) Node.js contributors.
+
+to-array (MIT)
+https://github.com/Raynos/to-array
+Copyright (c) 2012 Raynos.
+
+util-deprecate (MIT)
+https://github.com/TooTallNate/util-deprecate
+Copyright (c) 2014 Nathan Rajlich <nathan@tootallnate.net>
+
+visionmedia-debug (MIT)
+https://github.com/visionmedia/debug
+Copyright (c) 2014 TJ Holowaychuk <tj@vision-media.ca>
+
+webrtcsupport (MIT)
+https://github.com/HenrikJoreteg/webrtcsupport
+
+websockets-ws (MIT)
+https://github.com/websockets/ws
+Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
+
+wildemitter (MIT)
+https://github.com/HenrikJoreteg/wildemitter
+Copyright (c) 2019 Henrik Joreteg
+
+yeast (MIT)
+https://www.npmjs.com/package/yeast
+Copyright (c) 2015 Unshift.io, Arnout Kazemier,  the Contributors.
+_________________________________________________________________________________________________________________________
+
+
+BSD-3-Clause
+
+
+Copyright (c) <year> <owner>. All rights reserved. 
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. 
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. 
+
+
+_________________________________________________________________________________________________________________________
+
+
+ISC
+
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+_________________________________________________________________________________________________________________________
+
+
+MIT
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+
+(OSSNotice-7636_com.webos.app.commercial.lgpresenter.screenviewer.bb_250401)

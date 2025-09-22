@@ -1,0 +1,44 @@
+{
+  "private": true,
+  "name": "com.webos.app.commercial.lgpresenter.screenviewer",
+  "version": "1.2.0",
+  "license": "MIT",
+  "scripts": {
+    "start": "if-env NODE_ENV=production && npm run -s serve || npm run -s dev",
+    "build": "preact build --no-service-worker --no-prerender",
+    "stats": "preact build --no-service-worker --no-prerender --json",
+    "serve": "preact build && preact serve",
+    "dev": "preact watch",
+    "lint": "eslint src"
+  },
+  "eslintConfig": {
+    "extends": "eslint-config-synacor",
+    "eslintIgnore": [
+      "build/*"
+    ]
+  },
+  "browserslist": [
+    "Chrome 38"
+  ],
+  "devDependencies": {
+    "eslint": "4.14.0",
+    "eslint-config-synacor": "2.0.2",
+    "if-env": "1.0.0",
+    "node-forge":"0.10.0",
+    "selfsigned":"1.10.8",
+    "preact-cli": "2.1.0",
+    "minimatch": "3.0.4",
+    "@types/minimatch" : "3.0.3"
+  },
+  "dependencies": {
+    "mitt": "1.1.3",
+    "preact": "8.2.7",
+    "preact-smitty": "1.0.3",
+    "query-string": "5.0.1",
+    "simplewebrtc": "git+ssh://wish.lge.com/lgpresenter/lgpclient.git#@simplewebrtc_s.io_2.5",
+    "smitty": "2.0.3",
+    "webrtc-adapter": "4.2.2",
+    "@types/glob": "5.0.36",
+    "@types/node" : "7.10.14"
+  }
+}
